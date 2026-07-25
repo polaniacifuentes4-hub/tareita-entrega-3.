@@ -1,0 +1,81 @@
+/* el *permitira eliminar rellenos por defecto del navegador*/
+*{
+  margin: 0; /* quita el marco */
+  padding: 0; /* quita el relleno */
+  box-sizing: border-box; /*hace que tanto el ancho como el alto del sitio web incluya borde y padding */
+}
+body {
+    font-family: Arial; /*seleccion de fuente */
+    background: #e1f1df ; /* color de fondo del body*/
+}
+header {
+    background: #76f19b; /*fondo del titulo superior del header*/
+    color: aliceblue; /*color de la letra*/
+    text-align: center; /* alineacion de la letra al centro*/
+    padding: 40px; /*agrega un espacio internamente al rededor del contenido*/
+}
+nav{
+    background: #b6f3c8; /*color del fondo de nav*/
+}
+nav ul {
+     display: flex; /* distribuye el menu en fila*/
+     justify-content: center; /*ubica el menu al centro*/
+     list-style: none; /*quita los punto en la lista*/
+}
+nav li {
+    margin: 15px;
+}
+nav a {
+    color: rgb(87, 169, 240);
+    text-decoration: none;
+    font-weight: bold;
+}
+.slider {
+    width: 100%; /*todo el ancho disponible*/
+    height: 400px; /* define la altura*/
+    overflow: hidden;/* oculta lo que salga en el contenedor*/
+}
+.slider img{
+    width: 100%;/*todo el ancho disponible*/
+    height: 100%;/* define la altura*/
+    object-fit: cover; /*recorta la imagen sin deformarla */
+    transition: 1s; /* suaviza el cambio de imagen*/
+}
+main{
+    width: 90%; /*reduce el anchopara dejar margenes laterales */
+    margin: auto; /*centra el contenedor en la pagina */
+    display: flex; /*coloca el contenido en columnas flexibles */
+    gap: 20px; /*deja espacio entre las columnas */
+    padding: 30px; /*agrega espacio interior */
+}
+
+section {
+    flex: 3; /*hace que este bloque ocupe mas espacio que el aside */
+    background: #fcfcfc;/*fondo blanco para destacar el contenido*/
+    padding: 20px; /*espacio interno en las secciones*/
+}
+
+aside{
+    flex: 1;
+    background: #f8faf8;
+    padding: 20px;
+}
+footer {
+    background: #76f19b;
+    color: rgb(87, 169, 240);
+    padding: 20px;
+    text-align: center;
+}
+/*ajuste para pantalla pequeñas*/
+@media (max-width:768px){
+    nav ul{
+        flex-direction: column;
+        text-align: center;
+    }
+    main{
+        flex-direction: column;
+    }
+    .slider{
+        height: 220px;
+    }
+}
